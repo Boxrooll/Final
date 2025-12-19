@@ -1,0 +1,150 @@
+
+@font-face {
+  font-family: TF2;
+  src: url(tf2build.ttf);
+}
+
+body {
+  font-family: "Bombardier-Regular.ttf", sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+  background-color: #4dacca;
+  z-index: 2;
+}
+
+
+#Logo img{
+  display: inline;
+   transform: scale(2);
+}
+
+
+header{
+  font-family: "TF2";
+}
+
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+ul {
+  margin: 0;
+  list-style: none;
+}
+
+.btn-1 {
+  height: 38px;
+  background-color: #c88901;
+  border: 0;
+  padding: 0 30px;
+  color: #000000;
+}
+
+.light {
+  background-color: #e6e6e6;
+  color: #2d2b3e;
+}
+
+.dark {
+  background-color: #2d2b3e;
+  color: #e6e6e6;
+}
+
+.light, .dark {
+  padding: 15px;
+  margin: 10px 0;
+}
+
+/* Header */
+header {
+  background-color: #115c72;
+  color: #36c8f4;
+  border-bottom: 7px solid #000000;
+  padding: 20px 0;
+}
+
+header div:nth-of-type(1) {
+  display: flex;
+  justify-content: space-between;
+}
+
+header ul {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+header a {
+  color: #4dacca;
+  padding: 0 20px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+#highlight, #current a {
+  color: #4dacca;
+  font-weight: 700;
+}
+
+header a:not(#current a):hover {
+  color: #000000;
+  font-weight: 700;
+}
+
+body {
+  background-image: url("nicole-dorosh-ror2-update3-keyart-04-nologo.jpg");
+  background-position: center center;
+  text-align: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 200vh;
+}
+
+.imagesB {
+    scale: 50%;
+    margin-top: -355px;
+    display: flex;
+    flex-direction: row;
+    gap: 900px;
+    margin-right: 1000px;
+
+        
+            transform: rotate(20deg);
+        
+}
+
+body{
+  background-color: #166dbd;
+}
+div.DLC{
+  display: grid;
+  scale: 50%;
+}
+
+div.AC:hover {
+  transform: scale(1.08);
+  background-color: #1e293b;
+  box-shadow: 0 0 25px rgba(34, 211, 238, 0.9);
+}
+
+.MainBody {
+  background-color: #166dbd;
+  color: #49204a;
+}
+div.KoN{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: inline; 
+  gap: 15px;
+
+      #Mithrix{
+    scale: 30%;
+  }
+       #False{
+    scale: 30%;
+  }
+}
